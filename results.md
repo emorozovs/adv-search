@@ -25,9 +25,9 @@
 |---|---|---|---|---|---|
 | 2017 | 2.0D | 211 тыс. | 15,980 € | 2026-11-18 | [Sakarā ar jauna auto iegādi pārdodu Volvo V90 Cross Country, D4, 190 hp, Awd pil](https://www.ss.lv/msg/ru/transport/cars/volvo/v90/cemmdc.html) |
 | 2017 | 2.0D | - | 16,550 € | 2026-11-18 | [Volvo V90 Cross Country D5 2.0L dīzelis, 173 kW, 07.2017 g. 252 732 km Au](https://www.ss.lv/msg/ru/transport/cars/volvo/v90/cbxpbk.html) |
+| 2018 | 2.0D | 215 тыс. | 16,995 € | 2026-11-18 | [Tikko ievests Volvo V90 Cross Country Awd-4x4 2.0D 140kw-190z. s jaudu, aprīkots](https://www.ss.lv/msg/ru/transport/cars/volvo/v90/cgcppf.html) |
 | 2017 | 2.0D | 220 тыс. | 17,000 € | 2026-11-18 | [Pārdodu Volvo V90 Cross Country, D4, 190 hp, Awd pilnpiedziņa, tehniskā skate lī](https://www.ss.lv/msg/ru/transport/cars/volvo/v90/cdonen.html) |
 | 2018 | 2.0D | 210 тыс. | 17,390 € | 2026-11-18 | [Tikko ievests. Volvo V90 Cross Country 4x4 Awd 2.0 D4 (140kw-190z/s) Dīzelis. ar](https://www.ss.lv/msg/ru/transport/cars/volvo/v90/cxmfox.html) |
-| 2018 | 2.0D | 215 тыс. | 17,495 € | 2026-11-18 | [Tikko ievests Volvo V90 Cross Country Awd-4x4 2.0D 140kw-190z. s jaudu, aprīkots](https://www.ss.lv/msg/ru/transport/cars/volvo/v90/cgcppf.html) |
 | 2017 | 2.0D | - | 17,500 € | 2026-11-28 | [Pārdodu Volvo V90 Cross Country, 2017. gads, 6 pakāpju manuālā kārba Pārdodu](https://www.ss.lv/msg/ru/transport/cars/volvo/v90/cblbfi.html) |
 | 2017 | 2.0D | 202 тыс. | 17,500 € | 2026-11-18 | [Pārdod Volvo V90 Cross Country D4 190zs. Ziemas riepas uz R18 vieglmetāla diskie](https://www.ss.lv/msg/ru/transport/cars/volvo/v90/cblhnd.html) |
 | 2019 | 2.0D | - | 17,580 € | 2026-11-22 | [V 90 D4 Awd Cross Country, 223 tk. km nobr. - 2.0 Tdi, 190 PS - automātiskā ā](https://www.ss.lv/msg/ru/transport/cars/volvo/v90/cdhfli.html) |
