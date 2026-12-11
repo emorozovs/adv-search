@@ -1,20 +1,19 @@
 # Current matches
 
-## VW Passat Alltrack (13)
+## VW Passat Alltrack (12)
 
 | Year | Engine | Mileage | Price | First seen | Ad |
 |---|---|---|---|---|---|
 | 2016 | 2.0D | 232 тыс. | 8,400 € | 2026-12-03 | [VW Passat Alltrack, 2.0 Tdi, 110kW / 150 ZS Tikko samainītas siksnas, sprau](https://www.ss.lv/msg/ru/transport/cars/volkswagen/passat-alltrack/cdkbch.html) |
 | 2016 | 2.0D | 239 тыс. | 11,650 € | 2026-11-18 | [VW Passat Alltrack B8 Variant 2.0 Tdi 140kw (190 Zs) 4Motion, Full-Led, Webasto](https://www.ss.lv/msg/ru/transport/cars/volkswagen/passat-alltrack/cdbnnd.html) |
 | 2016 | 2.0D | - | 11,900 € | 2026-11-20 | [Pārdod Volkswagen Passat Alltrack 2.0Tdi 190Zs 4Motion, Acc, Led, Webasto, Carpl](https://www.ss.lv/msg/ru/transport/cars/volkswagen/passat-alltrack/cxbmlf.html) |
-| 2016 | 2.0D | 200 тыс. | 12,000 € | 2026-11-19 | [Nesteidzīgi pārdodu mūsu ģimenes uzticamo auto ar 190Hp dīzelīti. Auto ar paties](https://www.ss.lv/msg/ru/transport/cars/volkswagen/passat-alltrack/ccogie.html) |
 | 2017 | 2.0D | 246 тыс. | 12,390 € | 2026-11-18 | [VW Passat Alltrack 2.0 Tdi 4Motion Executive, 190 ZS. Kopts un labi uzturēts Pas](https://www.ss.lv/msg/ru/transport/cars/volkswagen/passat-alltrack/cbjjpe.html) |
 | 2018 | 2.0D | 210 тыс. | 12,990 € | 2026-11-28 | [VW Passat Alltrack B8 Variant 4Motion 2.0 Tdi Dsg7 Izskatām maiņas piedāvājumus](https://www.ss.lv/msg/ru/transport/cars/volkswagen/passat-alltrack/booxxj.html) |
 | 2016 | 2.0D | 247 тыс. | 13,500 € | 2026-11-25 | [Pārdodu Volkswagen Passat B8 Alltrack 2.0 Bitdi (176 kW / 240 Zs), 4Motion, Dsg](https://www.ss.lv/msg/ru/transport/cars/volkswagen/passat-alltrack/bmgxkm.html) |
 | 2019 | 2.0D | 200 тыс. | 14,350 € | 2026-11-19 | [VW Passat Alltrack 2.0d 140kw/190hp. Lizings No 180eur/men. Lai pārbaudī](https://www.ss.lv/msg/ru/transport/cars/volkswagen/passat-alltrack/cbphig.html) |
 | 2018 | 2.0D | - | 14,950 € | 2026-11-18 | [VW Passat Alltrack. Automāts. Pilnpiedziņa. Apsildāma stūre. Servisa vēsture. La](https://www.ss.lv/msg/ru/transport/cars/volkswagen/passat-alltrack/cgfpjn.html) |
 | 2018 | 2.0D | 242 тыс. | 14,990 € | 2026-11-18 | [VW Passat Alltrack 4Motion 2018. gada ar Garantiju, 2.0 dīzeļdzinējs ar automāti](https://www.ss.lv/msg/ru/transport/cars/volkswagen/passat-alltrack/cgcheb.html) |
-| 2022 | 2.0D | 244 тыс. | 16,500 € | 2026-11-18 | [VW Passat Alltrack 4motion 2.0 dīzelis 147kw, Automāts. 147 kw / 200 ZS Auto](https://www.ss.lv/msg/ru/transport/cars/volkswagen/passat-alltrack/booooe.html) |
+| 2022 | 2.0D | 244 тыс. | 15,950 € | 2026-12-11 | [VW Passat Alltrack 4motion 2.0 dīzelis 147kw, Automāts. 147 kw / 200 ZS Auto](https://www.ss.lv/msg/ru/transport/cars/volkswagen/passat-alltrack/cghlix.html) |
 | 2019 | 2.0D | 174 тыс. | 16,700 € | 2026-11-18 | [Pārdodu vai mainu. Vw passat alltrack b8, 2019 gada, 2.0tdi (140 kw). 4.motion](https://www.ss.lv/msg/ru/transport/cars/volkswagen/passat-alltrack/cgceil.html) |
 | 2021 | 2.0D | 169 тыс. | 16,950 € | 2026-11-18 | [Volkswagen Passat Alltrack, 2.0 dīzelis, 2021.g. , 147kW Automātiskā pārnesum](https://www.ss.lv/msg/ru/transport/cars/volkswagen/passat-alltrack/celoli.html) |
 
