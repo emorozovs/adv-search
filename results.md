@@ -14,11 +14,12 @@
 | 2019 | 2.0D | 174 тыс. | 16,700 € | 2026-11-18 | [Pārdodu vai mainu. Vw passat alltrack b8, 2019 gada, 2.0tdi (140 kw). 4.motion](https://www.ss.lv/msg/ru/transport/cars/volkswagen/passat-alltrack/cgceil.html) |
 | 2021 | 2.0D | 169 тыс. | 16,950 € | 2026-12-14 | [Volkswagen Passat Alltrack, 2.0 dīzelis, 2021.g. , 147kW Automātiskā pārnesum](https://www.ss.lv/msg/ru/transport/cars/volkswagen/passat-alltrack/cghled.html) |
 
-## Volvo V90 Cross Country (2)
+## Volvo V90 Cross Country (3)
 
 | Year | Engine | Mileage | Price | First seen | Ad |
 |---|---|---|---|---|---|
 | 2018 | 2.0D | 220 тыс. | 16,500 € | 2026-12-14 | [Pārdod Volvo v90 Cross Country zem tirgus vērtības. Zobsiksna nomainīta, nākamre](https://www.ss.lv/msg/ru/transport/cars/volvo/v90/cbxpbl.html) |
+| 2018 | 2.0D | 215 тыс. | 16,995 € | 2026-11-18 | [Tikko ievests Volvo V90 Cross Country Awd-4x4 2.0D 140kw-190z. s jaudu, aprīkots](https://www.ss.lv/msg/ru/transport/cars/volvo/v90/cgcppf.html) |
 | 2019 | 2.0D | - | 17,575 € | 2026-12-14 | [V 90 D4 Awd Cross Country, 223 tk. km nobr. - 2.0 Tdi, 190 PS - automātiskā ā](https://www.ss.lv/msg/ru/transport/cars/volvo/v90/ccjopp.html) |
 
 ## Subaru Outback (3)
