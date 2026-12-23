@@ -20,11 +20,10 @@
 | 2018 | 2.0D | 215 тыс. | 16,995 € | 2026-11-18 | [Tikko ievests Volvo V90 Cross Country Awd-4x4 2.0D 140kw-190z. s jaudu, aprīkots](https://www.ss.lv/msg/ru/transport/cars/volvo/v90/cgcppf.html) |
 | 2019 | 2.0D | - | 17,575 € | 2026-12-14 | [V 90 D4 Awd Cross Country, 223 tk. km nobr. - 2.0 Tdi, 190 PS - automātiskā ā](https://www.ss.lv/msg/ru/transport/cars/volvo/v90/ccjopp.html) |
 
-## Subaru Outback (3)
+## Subaru Outback (2)
 
 | Year | Engine | Mileage | Price | First seen | Ad |
 |---|---|---|---|---|---|
 | 2018 | 2.5 | 112 тыс. | 14,350 € | 2026-12-21 | [Auto labā tehniskā un vizuālā stāvoklī. Visās apkopes Subaru centra. 100% tīra v](https://www.ss.lv/msg/ru/transport/cars/subaru/outback/cmxnb.html) |
 | 2019 | 2.5 | 120 тыс. | 17,490 € | 2026-11-18 | [Subaru Outback 4x4 ar 2.5 Benzīna dzinēju un Automātisko ātrumkārbu-175 Z/s. Vid](https://www.ss.lv/msg/ru/transport/cars/subaru/outback/dcogx.html) |
-| 2019 | 2.5 | 141 тыс. | 17,900 € | 2026-12-08 | [Northern Lights Limited, Black Edition, Outback, 2.5i, Cvt Automātiskā pārnesumk](https://www.ss.lv/msg/ru/transport/cars/subaru/outback/bebeli.html) |
 
